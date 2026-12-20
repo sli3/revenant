@@ -2,6 +2,10 @@
 
 A pixel-art skull drone on a 2.4" ESP32 touch screen. It shows your Claude usage limits and service status, reacts live while Claude Code works, and follows jobs that Claude hands to Codex.
 
+![Revenant's main screen, showing Claude limits and a weekly pace reading](docs/images/01-watching.png)
+
+![Revenant reacting during a Claude Code session](docs/images/revenant-claude-session.gif)
+
 Write-up: https://blog.decodedphilosophy.io/blog/revenant/
 
 > Personal project. Not affiliated with, or endorsed by, Anthropic or OpenAI.
@@ -19,6 +23,8 @@ Write-up: https://blog.decodedphilosophy.io/blog/revenant/
 It starts on Revenant. Tap anywhere above the footer to cycle through six avatars. Revenant and its darker twin Grave have the full set of reactions; the others borrow a mood. The choice is remembered across restarts.
 
 ## How it works
+
+![Claude Code's status line and hooks send limits and activity to the board; a Codex watcher sends Codex limits; the board checks public status pages](docs/images/how-it-works.png)
 
 | Data | Where it comes from |
 | --- | --- |
