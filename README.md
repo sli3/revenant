@@ -2,8 +2,6 @@
 
 A pixel-art skull drone on a 2.4" ESP32 touch screen. It shows your Claude usage limits and service status, reacts live while Claude Code works, and follows jobs that Claude hands to Codex.
 
-![Revenant's main screen, showing Claude limits and a weekly pace reading](docs/images/01-watching.png)
-
 ![Revenant reacting during a Claude Code session](docs/images/revenant-claude-session.gif)
 
 Write-up: https://blog.decodedphilosophy.io/blog/revenant/
